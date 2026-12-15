@@ -1,0 +1,13 @@
+test_7_hospitals_25_doctors (test_app.Test.test_7_hospitals_25_doctors) ... ok
+test_failure_keeps_date_and_flags (test_app.Test.test_failure_keeps_date_and_flags) ... ok
+test_fatima_dates (test_app.Test.test_fatima_dates) ... ok
+test_live_page (test_app.Test.test_live_page) ... ok
+test_no_date_assumption (test_app.Test.test_no_date_assumption) ... ok
+test_old_week_not_reused (test_app.Test.test_old_week_not_reused) ... ok
+test_three_views_one_doctor_row (test_app.Test.test_three_views_one_doctor_row) ... ok
+test_unknown_symbol (test_app.Test.test_unknown_symbol) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.092s
+
+OK

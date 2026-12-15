@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: derma-schedule
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: DERMA_PERIODIC
+        value: "1"
